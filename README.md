@@ -24,7 +24,7 @@ pip install django-tastypie
 
 ## الكلمات اللي بتضيفها
 
-**48 عنصراً عربياً** (الدوال: 46، الثوابت: 2).
+**47 عنصراً عربياً** (الدوال: 45، الثوابت: 2).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -54,7 +54,6 @@ pip install django-tastypie
 | `تاستيبي_فاليداتيون_فورم_فاليداتيون_هل_فاليد` | `tastypie.validation.FormValidation.is_valid` | دالة |
 | `تاستيبي_فاليداتيون_كلينيد_بيانات_فورم_فاليداتيون` | `tastypie.validation.CleanedDataFormValidation` | دالة |
 | `تاستيبي_فاليداتيون_كلينيد_بيانات_فورم_فاليداتيون_هل_فاليد` | `tastypie.validation.CleanedDataFormValidation.is_valid` | دالة |
-| `تاستيبي_ميجراتيونس_0002_ابي_اكسيس_ورل_طول_ميجراتيون` | `tastypie.migrations.0002_api_access_url_length.Migration` | دالة |
 | `تاستيبي_هتب_هتب_ابليكاتيون_خطأ` | `tastypie.http.HttpApplicationError` | دالة |
 | `تاستيبي_هتب_هتب_اكسيبتيد` | `tastypie.http.HttpAccepted` | دالة |
 | `تاستيبي_هتب_هتب_باد_ريكويست` | `tastypie.http.HttpBadRequest` | دالة |
