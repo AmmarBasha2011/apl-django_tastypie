@@ -35,7 +35,6 @@ DJANGO_TASTYPIE_FUNCS = {
     "تاستيبي_فاليداتيون_فورم_فاليداتيون_هل_فاليد": "tastypie.validation.FormValidation.is_valid",
     "تاستيبي_فاليداتيون_كلينيد_بيانات_فورم_فاليداتيون": "tastypie.validation.CleanedDataFormValidation",
     "تاستيبي_فاليداتيون_كلينيد_بيانات_فورم_فاليداتيون_هل_فاليد": "tastypie.validation.CleanedDataFormValidation.is_valid",
-    "تاستيبي_ميجراتيونس_0002_ابي_اكسيس_ورل_طول_ميجراتيون": "tastypie.migrations.0002_api_access_url_length.Migration",
     "تاستيبي_هتب_هتب_ابليكاتيون_خطأ": "tastypie.http.HttpApplicationError",
     "تاستيبي_هتب_هتب_اكسيبتيد": "tastypie.http.HttpAccepted",
     "تاستيبي_هتب_هتب_باد_ريكويست": "tastypie.http.HttpBadRequest",
