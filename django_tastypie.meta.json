@@ -1,0 +1,15 @@
+{
+ "lib": "django_tastypie",
+ "published_words": 48,
+ "published_funcs": 46,
+ "published_consts": 2,
+ "dropped_syntax": 1,
+ "dropped_paths": [
+  "tastypie.migrations.0002_api_access_url_length.Migration"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 47,
+ "after_funcs": 45,
+ "after_consts": 2,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
