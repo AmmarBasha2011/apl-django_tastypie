@@ -1,20 +1,20 @@
 {
-  "name": "django_tastypie",
-  "package": "django-tastypie",
-  "version": "1.0.0",
-  "title": "مكتبة django_tastypie — مكتبة tastypie للغة APL للغة APL",
-  "description": "مكتبة tastypie للغة APL. كلمات عربية للغة APL تلف حزمة tastypie.",
-  "entry": "django_tastypie_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-tastypie"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_tastypie"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_tastypie"
+ "name": "django_tastypie",
+ "package": "django-tastypie",
+ "version": "1.0.0",
+ "title": "مكتبة django_tastypie للغة APL",
+ "description": "مكتبة tastypie للغة APL. كلمات عربية للغة APL تلف حزمة tastypie.",
+ "entry": "django_tastypie_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-tastypie"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_tastypie"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_tastypie"
 }
