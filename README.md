@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة django_tastypie للغة APL
 
 مكتبة tastypie للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tastypie`.
